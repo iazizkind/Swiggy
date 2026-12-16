@@ -9,6 +9,22 @@ body {
   color: #282c3f;
 }
 
-ul {
-  list-style: none;
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.Main {
+  padding: 32px 40px;
+}
+
+.Main-title {
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.Restaurantgrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
 }
