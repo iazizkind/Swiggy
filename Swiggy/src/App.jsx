@@ -1,9 +1,11 @@
 import { useState } from "react";
 import Header from "./components/Header";
 import RestaurantCard from "./components/RestaurantCard";
-import restaurants from "./utils/mockData";
+import Shimmer from "./components/Shimmer";
+import useRestaurants from "./hooks/useRestaurants";
 
 function App() {
+  const { restaurants, isLoading } = useRestaurants();
   const [topRated, setTopRated] = useState(false);
   const [fastDelivery, setFastDelivery] = useState(false);
   const [searchText, setSearchText] = useState("");
@@ -50,9 +52,15 @@ function App() {
     fastButtonClass = "Filter-btn";
   }
 
-  // Show a message if nothing matches
+  // While loading, show the shimmer cards
+  let loadingMessege = null;
+  if (isLoading) {
+    loadingMessege = <Shimmer />;
+  }
+
+  // After loading, if nothing matches, show the "no results" message
   let emptyMessage = null;
-  if (finalShownResult.length === 0) {
+  if (!isLoading && finalShownResult.length === 0) {
     emptyMessage = (
       <p className="Empty-message">
         No restaurants match your filters. Try removing one.
@@ -94,6 +102,7 @@ function App() {
           </select>
         </div>
 
+        {loadingMessege}
         {emptyMessage}
 
         <div className="Restaurant-grid">
