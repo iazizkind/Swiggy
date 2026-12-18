@@ -23,8 +23,57 @@ a {
   margin-bottom: 24px;
 }
 
-.Restaurantgrid {
+.Filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.Search-input {
+  width: 260px;
+  padding: 8px 16px;
+  border: 1px solid #e2e2e7;
+  border-radius: 20px;
+  font-size: 14px;
+  outline: none;
+}
+
+.Search-input:focus {
+  border-color: #fc8019;
+}
+
+.Filter-btn {
+  padding: 8px 16px;
+  border: 1px solid #e2e2e7;
+  border-radius: 20px;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.Filter-btn-active {
+  background: #f0f0f5;
+  border-color: #282c3f;
+}
+
+.Restaurant-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 32px;
+}
+
+.Sort-select {
+  padding: 8px 16px;
+  border: 1px solid #e2e2e7;
+  border-radius: 20px;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+}
+.Empty-message {
+  color: #686b78;
+  font-size: 16px;
+  padding: 40px 0;
 }
