@@ -8,6 +8,22 @@ const restaurants = [
     deliveryTime: 30,
     cuisines: "Tibetan, Chinese",
     area: "Half Nagarjan",
+    menu: [
+      {
+        category: "Recommended",
+        items: [
+          { id: 101, name: "Chicken Momos", price: 180, isVeg: false },
+          { id: 102, name: "Veg Thukpa", price: 150, isVeg: true },
+        ],
+      },
+      {
+        category: "Noodles",
+        items: [
+          { id: 103, name: "Chicken Chowmein", price: 160, isVeg: false },
+          { id: 104, name: "Veg Hakka Noodles", price: 140, isVeg: true },
+        ],
+      },
+    ],
   },
   {
     id: 2,
@@ -18,6 +34,22 @@ const restaurants = [
     deliveryTime: 30,
     cuisines: "Punjabi, Indian",
     area: "Golaghat Road",
+    menu: [
+      {
+        category: "Recommended",
+        items: [
+          { id: 201, name: "Butter Chicken", price: 320, isVeg: false },
+          { id: 202, name: "Paneer Tikka", price: 260, isVeg: true },
+        ],
+      },
+      {
+        category: "Breads",
+        items: [
+          { id: 203, name: "Butter Naan", price: 50, isVeg: true },
+          { id: 204, name: "Garlic Naan", price: 60, isVeg: true },
+        ],
+      },
+    ],
   },
   {
     id: 3,
@@ -28,6 +60,22 @@ const restaurants = [
     deliveryTime: 30,
     cuisines: "Burgers, American",
     area: "Main Market",
+    menu: [
+      {
+        category: "Recommended",
+        items: [
+          { id: 301, name: "Classic Veg Burger", price: 120, isVeg: true },
+          { id: 302, name: "Crispy Chicken Burger", price: 160, isVeg: false },
+        ],
+      },
+      {
+        category: "Sides",
+        items: [
+          { id: 303, name: "French Fries", price: 90, isVeg: true },
+          { id: 304, name: "Chicken Nuggets", price: 130, isVeg: false },
+        ],
+      },
+    ],
   },
   {
     id: 4,
@@ -38,6 +86,22 @@ const restaurants = [
     deliveryTime: 35,
     cuisines: "Biryani, Mughlai",
     area: "Station Road",
+    menu: [
+      {
+        category: "Recommended",
+        items: [
+          { id: 401, name: "Chicken Biryani", price: 280, isVeg: false },
+          { id: 402, name: "Veg Biryani", price: 220, isVeg: true },
+        ],
+      },
+      {
+        category: "Starters",
+        items: [
+          { id: 403, name: "Chicken 65", price: 240, isVeg: false },
+          { id: 404, name: "Paneer 65", price: 210, isVeg: true },
+        ],
+      },
+    ],
   },
 ];
 

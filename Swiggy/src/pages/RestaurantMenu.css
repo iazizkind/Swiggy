@@ -1,0 +1,91 @@
+.Menu {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.Menu-info {
+  margin: 16px 0 8px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e9e9eb;
+}
+
+.Menu-section {
+  margin-bottom: 8px;
+}
+
+.Menu-category {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  padding: 16px 0;
+  border-bottom: 1px solid #e9e9eb;
+  cursor: pointer;
+}
+
+.Menu-category:hover {
+  color: #fc8019;
+}
+
+.Menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px dashed #e9e9eb;
+}
+
+.Menu-dish {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.Menu-dish-name {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.Menu-price {
+  color: #686b78;
+}
+
+.Veg-mark {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #1ba672;
+  border-radius: 3px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Veg-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #1ba672;
+}
+
+.Nonveg-mark {
+  border-color: #e43b4f;
+}
+
+.Nonveg-mark .Veg-dot {
+  background: #e43b4f;
+}
+
+.Add-btn {
+  padding: 8px 24px;
+  background: white;
+  color: #1ba672;
+  font-weight: bold;
+  font-size: 14px;
+  border: 1px solid #e2e2e7;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.Add-btn:hover {
+  background: #f0f0f5;
+}

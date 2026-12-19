@@ -2,6 +2,7 @@ import { useState } from "react";
 import RestaurantCard from "../components/RestaurantCard";
 import Shimmer from "../components/Shimmer";
 import useRestaurants from "../hooks/useRestaurants";
+import { Link } from "react-router";
 
 function Home() {
   const { restaurants, isLoading } = useRestaurants();
@@ -104,7 +105,10 @@ function Home() {
 
       <div className="Restaurant-grid">
         {finalShownResult.map((restaurant) => (
+          <Link to={"/restaurant/"+restaurant.id}>
           <RestaurantCard
+
+          
             key={restaurant.id}
             image={restaurant.image}
             name={restaurant.name}
@@ -112,7 +116,9 @@ function Home() {
             time={restaurant.time}
             cuisines={restaurant.cuisines}
             area={restaurant.area}
+          
           />
+          </Link>
         ))}
       </div>
     </main>
