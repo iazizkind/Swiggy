@@ -1,40 +1,49 @@
+import { Link } from "react-router";
 import "./Header.css";
 
 function Header() {
   return (
     <div className="Header">
       <div className="Header-left">
-        <img className="Header-logo" src="/swiggy-1.svg" alt="Swiggy logo" />
+        <Link to="/">
+          <img className="Header-logo" src="/swiggy-1.svg" alt="Swiggy logo" />
+        </Link>
         <span className="Header-location">Others</span>
       </div>
 
       <div className="Header-nav">
         <div className="Header-item">
           <img className="Header-icon" src="/icons/corporate.png" alt="" />
-          <a className="Header-nav-item" href="">Swiggy Corporate</a>
+          <span className="Header-nav-item">Swiggy Corporate</span>
         </div>
 
         <div className="Header-item">
           <img className="Header-icon" src="/icons/search.png" alt="" />
-          <a className="Header-nav-item" href="">Search</a>
+          <span className="Header-nav-item">Search</span>
         </div>
 
         <div className="Header-item">
           <img className="Header-icon" src="/icons/offers.png" alt="" />
-          <a className="Header-nav-item" href="">Offers</a>
+          <span className="Header-nav-item">Offers</span>
         </div>
 
         <div className="Header-item">
           <img className="Header-icon" src="/icons/help.png" alt="" />
-          <a className="Header-nav-item" href="">Help</a>
+          <span className="Header-nav-item">Help</span>
         </div>
 
         <div className="Header-item">
           <img className="Header-icon" src="/icons/signin.png" alt="" />
-          <a className="Header-nav-item" href="">Sign In</a>
+          <span className="Header-nav-item">Sign In</span>
         </div>
 
-        
+        <Link to="/about" className="Header-item">
+          <span className="Header-nav-item">About</span>
+        </Link>
+
+        <Link to="/cart" className="Header-item">
+          <span className="Header-nav-item">Cart (0)</span>
+        </Link>
       </div>
     </div>
   );
